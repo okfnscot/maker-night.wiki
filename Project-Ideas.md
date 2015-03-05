@@ -1,10 +1,21 @@
 # Topics
 
-## Light log (Gary)
+## Starter projects
+
+### Correlate two geo-coded tabular datasets from Edinburgh
+
+* [Footfall Data](http://www.edinburghopendata.info/dataset/monthly-footfall-data)
+* [Wifi Access Points](http://www.edinburghopendata.info/dataset/wi-fi-access-points)
+* [Vehicle Collisions](http://www.edinburghopendata.info/dataset/vehicle-collisions)
+
+
+
+
+## Light log 
 
 http://lightlogproject.org
 
-## Meet your MP (James)
+## Meet your MP
 
 With the upheaval in politics, and especially in Scotland following the referendum, voters  are faced with a bewildering amount of claims and information to wade through. What tools can you provide that will help voters reach a decision about who to vote for? The Democracy club has [collected some great ideas](https://github.com/DemocracyClub/Election/blob/master/IDEAS.mkd), and there's plenty of scope for experimentation.
 
@@ -46,6 +57,8 @@ Using something like a Raspberry Pi with its camera module is no more than £40 
 
 
 # Bits and Pieces
+
+* [City of Edinburgh Council open data catalogue](http://www.edinburghopendata.info)
 
 
 ## Mapping accidents in Edinburgh
