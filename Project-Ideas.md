@@ -1,6 +1,5 @@
-# Topics
 
-## Starter projects
+# Starter projects
 
 ### Correlate two geo-coded tabular datasets from Edinburgh
 
@@ -10,6 +9,7 @@
 
 
 
+# Other projects
 
 ## Light log 
 
