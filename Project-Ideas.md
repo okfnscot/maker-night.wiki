@@ -50,7 +50,7 @@ Using something like a Raspberry Pi with its camera module is no more than £40 
 
 # Technologies to play with
 
-* D3
+* [D3](d3js.org)
 * [plot.ly](https://plot.ly/ipython-notebooks/cartodb/)
 
 
