@@ -34,6 +34,16 @@ Data about traffic flows in Edinburgh is not easily obtainable. This project pro
 Using something like a Raspberry Pi with its camera module is no more than £40 of hardware. These are enough to run Open CV for image processing. Placed in suitable viewing locations they could provide running counts of pedestrians/vehicle/cyclists. The image data wouldn't be stored (minimise privacy issues), just the time/count data logs.
 
 
+## Build a website where people could ask for new CEC data to be published
+ 
+
+# Technologies to play with
+
+* D3
+* [plot.ly](https://plot.ly/ipython-notebooks/cartodb/)
+
+
+
 
 # Bits and Pieces
 
