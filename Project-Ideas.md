@@ -27,6 +27,14 @@ See also
 * https://github.com/ormiret/tinfoil-hat
 
 
+## Camera-based Real-time Traffic Monitoring
+
+Data about traffic flows in Edinburgh is not easily obtainable. This project proposes to use open hardware and software to monitor traffic in key city locations. This would help estimate the amount of travel that involves public transport and bicycles as opposed to private cars.
+
+Using something like a Raspberry Pi with its camera module is no more than £40 of hardware. These are enough to run Open CV for image processing. Placed in suitable viewing locations they could provide running counts of pedestrians/vehicle/cyclists. The image data wouldn't be stored (minimise privacy issues), just the time/count data logs.
+
+
+
 # Bits and Pieces
 
 
