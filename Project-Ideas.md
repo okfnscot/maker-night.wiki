@@ -48,11 +48,6 @@ Using something like a Raspberry Pi with its camera module is no more than £40 
 ## Build a website where people could ask for new CEC data to be published
  
 
-# Technologies to play with
-
-* [D3](d3js.org)
-* [plot.ly](https://plot.ly/ipython-notebooks/cartodb/)
-
 
 
 
